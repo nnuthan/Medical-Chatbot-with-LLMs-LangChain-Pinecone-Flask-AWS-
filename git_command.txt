@@ -1,0 +1,10 @@
+cd /d
+cd file_folder_name
+git clone
+cd file_name 
+
+clear #to clear git bash
+
+#push file to got repo after creating or running template or bash script
+git add.
+git commit -m "folder structure added"
